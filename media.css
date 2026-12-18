@@ -1,0 +1,66 @@
+@media(max-width:1016px){
+    .header__items{
+        .right{
+            a,.btn{
+                display: none;
+            }
+
+            .menu{
+                display: block;
+            }
+        }
+    }
+
+    
+
+}
+
+@media(max-width:1150px){
+    .section1__items{
+        flex-direction: column;
+        .section1__items__left{
+            max-width: 375px;
+            h1{
+                font-size: 28px;
+            }
+            p{
+                font-size: 16px;
+            }
+
+            .btn2{
+                button{
+                    padding: 19px 120px;
+                }
+            }
+            .total_sales{
+                .total__sale1{
+                    h3{
+                        font-size: 22px;
+                    }
+                    p{
+                        font-size: 16px;
+                    }
+                }
+            }
+
+        }
+
+        .section1__items__right{
+            max-width: 375px;
+            width: 100%;
+            img{
+                max-width: 375px;
+            }
+            .space_walking{
+                h3{
+                    font-size: 22px;
+                }
+                .animakid{
+                    p{
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+    }
+}
